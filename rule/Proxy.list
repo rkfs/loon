@@ -3101,6 +3101,7 @@ DOMAIN-SUFFIX,acrobat.com
 DOMAIN-SUFFIX,documentcloud.adobe.com
 DOMAIN-SUFFIX,typekit.com
 DOMAIN-SUFFIX,scene7.com
+DOMAIN-SUFFIX,adobeaemcloud.com
 DOMAIN-SUFFIX,api.allorigins.win
 DOMAIN-SUFFIX,lever.co
 DOMAIN-SUFFIX,jobs.lever.co
@@ -5080,6 +5081,8 @@ DOMAIN-SUFFIX,amanatsea.com
 DOMAIN-SUFFIX,atma.com
 DOMAIN-SUFFIX,janu.com
 DOMAIN-SUFFIX,capellahotels.com
+DOMAIN-SUFFIX,capellahotelgroup.com
+DOMAIN-SUFFIX,patinahotels.com
 DOMAIN-SUFFIX,mandarinoriental.com
 DOMAIN-SUFFIX,peninsula.com
 DOMAIN-SUFFIX,bulgarihotels.com
