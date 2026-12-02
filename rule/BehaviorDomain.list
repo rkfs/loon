@@ -154,7 +154,7 @@ DOMAIN-SUFFIX,cdn.smartlook.com
 DOMAIN-SUFFIX,cdn.mouseflow.com
 DOMAIN-SUFFIX,api.mouseflow.com
 DOMAIN-SUFFIX,eu-central-1-1.aws.cloud2.influxdata.com
-DOMAIN-SUFFIX,s.go-mpulse.net
+DOMAIN-SUFFIX,go-mpulse.net
 DOMAIN-SUFFIX,akstat.io
 DOMAIN-SUFFIX,fresnel-events.vimeocdn.com
 DOMAIN-SUFFIX,fresnel.vimeocdn.com
@@ -306,7 +306,6 @@ DOMAIN-SUFFIX,reporting.cdndex.io
 DOMAIN-SUFFIX,inapps.appsflyer.com
 DOMAIN-SUFFIX,ph.mintlify.com
 DOMAIN-SUFFIX,r.wdfl.co
-DOMAIN-SUFFIX,s.go-mpulse.net
 DOMAIN-SUFFIX,s.union.360.cn
 DOMAIN-SUFFIX,split.io
 DOMAIN-SUFFIX,vpdcp.com
@@ -342,3 +341,4 @@ DOMAIN-SUFFIX,quantummetric.com
 DOMAIN-SUFFIX,g594253006.co
 DOMAIN-SUFFIX,microapps.bigcommerce.com
 DOMAIN-SUFFIX,shgcdn3.com
+DOMAIN-SUFFIX,btttag.com
