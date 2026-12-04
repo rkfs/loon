@@ -344,3 +344,6 @@ DOMAIN-SUFFIX,shgcdn3.com
 DOMAIN-SUFFIX,btttag.com
 DOMAIN-SUFFIX,appboycdn.com
 DOMAIN-SUFFIX,events.launchdarkly.com
+DOMAIN-SUFFIX,analytics-api-s.cloudinary.com
+DOMAIN-SUFFIX,video-analytics-api.cloudinary.com
+DOMAIN-SUFFIX,analytics.de.algolia.com
