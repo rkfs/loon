@@ -100,6 +100,7 @@ DOMAIN-SUFFIX,chromeenterprise.google
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,googleplay.com
 DOMAIN-SUFFIX,play.google.com
+DOMAIN-SUFFIX,play.google
 DOMAIN-SUFFIX,android.clients.google.com
 DOMAIN-SUFFIX,update.googleapis.com
 DOMAIN-SUFFIX,play-lh.googleusercontent.com
